@@ -1,0 +1,14 @@
+Variable introduction:
+let brand = 'Katti';
+console.log(brand);
+
+var variableName = value;
+
+2 new ways:
+
+let:
+let mutable = "This can change";
+
+const:
+
+const immutable  = "This is not change!";
